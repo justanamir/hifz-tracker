@@ -1,0 +1,21 @@
+{
+  "name": "Hifz Tracker",
+  "short_name": "Hifz",
+  "description": "Quran memorization tracker with 3-Ring spaced repetition",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0d0a07",
+  "theme_color": "#e0bd4a",
+  "lang": "en",
+  "categories": ["education", "lifestyle"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
